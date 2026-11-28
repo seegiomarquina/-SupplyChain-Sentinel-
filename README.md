@@ -1,4 +1,4 @@
-# 🚀 SupplyChain Sentinel AI
+#  SupplyChain Sentinel 
 ### Predictive Supply Chain Intelligence & Inventory Optimization
 
 **Day 16 | Data Science Portfolio Challenge**
